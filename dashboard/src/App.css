@@ -1,0 +1,142 @@
+.app {
+  min-height: 100vh;
+  background: #1a1a2e;
+  color: #eee;
+}
+
+.loading, .error {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-size: 1.2rem;
+}
+
+.error {
+  color: #ff6b6b;
+}
+
+.header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 2rem;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.header p {
+  margin: 0.5rem 0 0;
+  opacity: 0.9;
+}
+
+.dashboard {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.chart-section {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.chart-section.half {
+  grid-column: span 1;
+}
+
+.chart-section:not(.half) {
+  grid-column: span 2;
+}
+
+.chart-section h2 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  color: #a8dadc;
+}
+
+.table-section {
+  grid-column: span 2;
+  background: #16213e;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.table-section h2 {
+  margin: 0 0 1rem;
+  font-size: 1.2rem;
+  color: #a8dadc;
+}
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  text-align: left;
+  border-bottom: 1px solid #2a3a5e;
+}
+
+th {
+  background: #0f3460;
+  font-weight: 600;
+}
+
+tr:hover {
+  background: #1f3a5f;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.pagination button {
+  background: #667eea;
+  border: none;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.pagination button:hover:not(:disabled) {
+  background: #764ba2;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.pagination span {
+  color: #a8dadc;
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .chart-section,
+  .table-section {
+    grid-column: span 1;
+  }
+}

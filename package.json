@@ -1,0 +1,23 @@
+{
+  "name": "comifuro-crawler",
+  "version": "1.0.0",
+  "description": "API data crawler with PostgreSQL storage and analytics dashboard",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "crawl": "node src/index.js",
+    "server": "node src/server.js",
+    "setup-db": "node src/setup-db.js"
+  },
+  "keywords": ["crawler", "api", "postgresql", "analytics"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "pg": "^8.11.3"
+  }
+}
